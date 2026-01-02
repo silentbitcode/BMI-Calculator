@@ -17,5 +17,5 @@ fn calculate_bmi(weight: &str, height: &str) -> f64 {
     let w: f64 = weight.parse().expect("Invalid weight");
     let h: f64 = height.parse().expect("Invalid height");
     w / (h * h)
-    //eight / (height * height)
+    //weight / (height * height)
 }
