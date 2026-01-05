@@ -19,3 +19,5 @@ fn calculate_bmi(weight: &str, height: &str) -> f64 {
     w / (h * h)
     //weight / (height * height)
 }
+
+//todo build a simple frontend and host it (maybe on vercel) so as to do the conversions on a ui
